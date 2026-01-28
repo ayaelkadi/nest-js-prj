@@ -1,0 +1,31 @@
+### Get all Products
+GET http://localhost:5000/api/products?minPrice=80&maxPrice=800&title=laptop
+# Authorization: thisIsAToken
+### Get single Product
+GET http://localhost:5000/api/products/11
+
+
+### create new Product
+POST http://localhost:5000/api/products
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlclR5cGUiOiJhZG1pbiIsImlhdCI6MTc2OTE3ODc0NywiZXhwIjoxNzY5MjY1MTQ3fQ.aNMAiYzMiEiTOEKWzp1Q5tjkepEnlNEBz1e8CC0oObA
+
+{
+    "title": "my book in programming",
+    "description":"about programmin",
+    "price": 16
+}
+
+### update product
+PUT http://localhost:5000/api/products/3
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTIsInVzZXJUeXBlIjoibm9ybWFsX3VzZXIiLCJpYXQiOjE3NjkxODAwNDUsImV4cCI6MTc2OTI2NjQ0NX0.EQseSWIse-KF9cHp0KmerciK0wylh-Wt2NA62ao531g
+
+{
+    "title": "product updated 3 again"
+
+}
+
+### delete product
+DELETE  http://localhost:5000/api/products/6
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlclR5cGUiOiJhZG1pbiIsImlhdCI6MTc2OTI1MDg0NiwiZXhwIjoxNzY5MzM3MjQ2fQ.HxStswds1MkNc_znaRWgC7ECxMjhL93rFRKMZtlJgAU

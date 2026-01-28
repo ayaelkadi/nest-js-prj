@@ -1,0 +1,31 @@
+### Register
+POST http://localhost:5000/api/users/auth/register
+Content-Type: application/json
+
+{
+  
+    "email":"naima@email.com",
+    "password":"12345678"
+}
+
+### Login
+POST http://localhost:5000/api/users/auth/login
+Content-Type : application/json
+
+
+
+{
+    "email": "naima@email.com",
+    "password":"12345678"
+}
+
+### GET CURRENT USER
+GET http://localhost:5000/api/users/current-user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTIsInVzZXJUeXBlIjoibm9ybWFsX3VzZXIiLCJpYXQiOjE3NjkwOTI1MzksImV4cCI6MTc2OTE3ODkzOX0.YZ1mNoQ2XebB8pYWEzm6g6vNtN6-81QLT9us3192XKk
+
+### Get all Users
+GET http://localhost:5000/api/users
+
+### DELETE User
+DELETE http://localhost:5000/api/users/11
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEsInVzZXJUeXBlIjoibm9ybWFsX3VzZXIiLCJpYXQiOjE3NjkyNTA1MzAsImV4cCI6MTc2OTMzNjkzMH0.dbO-GQ_ojEsQDGEn5LVGFUi2xjCtv4PG0PuEI5Uy3qo
